@@ -35,15 +35,15 @@ minishell/
 
 🚀 Features
 
-*Interactive prompt with command history
+Interactive prompt with command history
 
-*Input parsing with proper quote and escape handling
+Input parsing with proper quote and escape handling
 
-*Support for pipes (|) and redirections (>, >>, <, <<)
+Support for pipes (|) and redirections (>, >>, <, <<)
 
-*Environment variable expansion ($VAR, $?)
+Environment variable expansion ($VAR, $?)
 
-*Built-in commands:
+Built-in commands:
 
     .echo [-n]
 
